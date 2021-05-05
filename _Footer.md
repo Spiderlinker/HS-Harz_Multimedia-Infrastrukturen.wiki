@@ -6,3 +6,7 @@
 - [Video-über-UDP-übertragen](Video-über-UDP-übertragen)
 
 ## JavaScript / HTML5 Implementierung
+
+SIP:
+- [https://jssip.net/](https://jssip.net/)
+- [https://sipjs.com/](https://sipjs.com/)
