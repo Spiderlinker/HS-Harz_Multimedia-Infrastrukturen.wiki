@@ -1,1 +1,4 @@
-Welcome to the HS-Harz_Multimedia-Infrastrukturen wiki!
+# Funktionsweise
+## Kommunikation mit NAT / Port-Forwarding
+![Kommunikation mit NAT](../../blob/base_layout/Dokumentation/Kommunikation%20mit%20NAT.jpg?raw=true)
+
