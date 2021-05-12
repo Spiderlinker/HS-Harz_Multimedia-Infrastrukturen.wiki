@@ -1,6 +1,7 @@
 # Inhaltsverzeichnis
 - [Funktionsweise](#Funktionsweise)
 - [Webseiten](#Webseiten)
+- [JSON-Formate](#JSON-Formate)
 
 # Funktionsweise
 ## Kommunikation mit NAT / Port-Forwarding
@@ -28,3 +29,17 @@ Diese Seite bekommt ein Anwender angezeigt, sobald ein anderer Benutzer versucht
 Diese Seite repräsentiert die eigentliche Chat-App. Zwei Benutzer haben sich miteinander verbunden und haben auf dieser Seite nun die Möglichkeit sich Nachrichten zu schicken oder über Audio und Video miteinander zu kommunizieren.
 
 ![Kommunikation mit NAT](../blob/base_layout/Dokumentation/Chat-View-Page.png?raw=true)
+
+
+# JSON-Formate
+Es soll ein JSON-Format entwickelt werden, mit dem es möglich ist, sowohl Textnachrichten (Chats) als auch Dateien zwischen den Benutzern auszustauschen. Hierfür könnte beispielsweise folgendes Format verwendet werden:
+
+```
+{
+    "senderID": "ID des Absenders, um die Nachricht einem Benutzer zuzuordnen",
+    "senderName" : "Name des Absenders",
+    "timestamp": 1620836840,
+    "type": "chat/file",
+    "content": "Textnachricht oder Dateiinhalt"
+}
+```
