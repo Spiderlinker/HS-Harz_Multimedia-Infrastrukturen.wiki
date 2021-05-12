@@ -43,3 +43,5 @@ Es soll ein JSON-Format entwickelt werden, mit dem es möglich ist, sowohl Textn
     "content": "Textnachricht oder Dateiinhalt"
 }
 ```
+
+Alternativ muss auch nicht die gesamte Datei in der JSON-Datei übertragen werden, sondern es wird lediglich ein Link in der Nachricht angegeben. Über diesen Link hat der Benutzer daraufhin die Möglichkeit, die entsprechende Datei herunterzuladen.
