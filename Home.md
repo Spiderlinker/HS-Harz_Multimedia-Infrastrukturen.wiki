@@ -1,12 +1,13 @@
 # Inhaltsverzeichnis
-[Funktionsweise](#Funktionsweise)
+- [Funktionsweise](#Funktionsweise)
+- [Webseiten](#Webseiten)
 
 # Funktionsweise
 ## Kommunikation mit NAT / Port-Forwarding
 ![Kommunikation mit NAT](../blob/base_layout/Dokumentation/Kommunikation%20mit%20NAT.jpg?raw=true)
 
 
-# (Web) Seiten
+# Webseiten
 ### Landing Page
 Dies ist die Startseite, die der Benutzer aufruft. Über diese Seite gelangt er zur eigentlichen Chat-App.
 
